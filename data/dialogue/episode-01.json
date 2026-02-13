@@ -1,0 +1,111 @@
+{
+  "episode": "01",
+  "title": "Undefined Entry",
+  "nodes": [
+    {
+      "id": "school_roof_start",
+      "speaker": "Father",
+      "tag": "control",
+      "line": "A theorem is not a belief. It stands whether you kneel or not.",
+      "choices": [
+        {
+          "text": "Then why fear my answer?",
+          "next": "school_roof_rin_defiant"
+        },
+        {
+          "text": "Maybe I don't belong here.",
+          "next": "school_roof_rin_quiet"
+        }
+      ]
+    },
+    {
+      "id": "school_roof_rin_defiant",
+      "speaker": "Rin",
+      "tag": "truth",
+      "line": "You call it proof. I call it permission to ignore everything else.",
+      "next": "school_roof_disowned"
+    },
+    {
+      "id": "school_roof_rin_quiet",
+      "speaker": "Rin",
+      "tag": "identity",
+      "line": "If your truth has no room for me, it was never universal.",
+      "next": "school_roof_disowned"
+    },
+    {
+      "id": "school_roof_disowned",
+      "speaker": "Father",
+      "tag": "control",
+      "line": "From this moment, you are not my son.",
+      "next": "street_stranger"
+    },
+    {
+      "id": "street_stranger",
+      "speaker": "Stranger",
+      "tag": "undefined",
+      "line": "Take good care of it.",
+      "next": "apartment_zero_division"
+    },
+    {
+      "id": "apartment_zero_division",
+      "speaker": "System",
+      "tag": "undefined",
+      "line": "INPUT ACCEPTED: 0 ÷ 0",
+      "next": "gate_scan"
+    },
+    {
+      "id": "gate_scan",
+      "speaker": "Gate Scanner",
+      "tag": "identity",
+      "line": "ENTRY STATUS: UNDEFINED. NO NUMERICAL CITIZEN RECORD FOUND.",
+      "choices": [
+        {
+          "text": "I'm just trying to pass.",
+          "next": "gate_response_plead"
+        },
+        {
+          "text": "Maybe your system is wrong.",
+          "next": "gate_response_mock"
+        },
+        {
+          "text": "...",
+          "next": "gate_response_silent"
+        }
+      ]
+    },
+    {
+      "id": "gate_response_plead",
+      "speaker": "Guard",
+      "tag": "control",
+      "line": "Undefined entries don't pass. They get processed.",
+      "next": "gate_combat"
+    },
+    {
+      "id": "gate_response_mock",
+      "speaker": "Guard",
+      "tag": "control",
+      "line": "The system is never wrong. Detain him.",
+      "next": "gate_combat"
+    },
+    {
+      "id": "gate_response_silent",
+      "speaker": "Guard",
+      "tag": "control",
+      "line": "Silence confirms non-cooperation. Detain him.",
+      "next": "gate_combat"
+    },
+    {
+      "id": "gate_combat",
+      "speaker": "System",
+      "tag": "truth",
+      "line": "ALERT LEVEL 2. FORCE AUTHORIZED.",
+      "next": "episode_end"
+    },
+    {
+      "id": "episode_end",
+      "speaker": "Narrator",
+      "tag": "undefined",
+      "line": "He was not counted. So the city decided he could be erased."
+    }
+  ]
+}
